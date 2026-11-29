@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url>
+  <loc>https://setsonstream.tv/game/super-smash-bros-melee/tournament/lab-monster-116/set/110665669/</loc>
+  <lastmod>2026-11-28T23:51:35.000Z</lastmod>
+  <changefreq>hourly</changefreq>
+  <priority>0.8</priority>
+  <video:video>
+    <video:thumbnail_loc>
+      https://images.start.gg/images/tournament/977353/image-6d3f0315fc990b4184319d7e45ba7922.png
+    </video:thumbnail_loc>
+    <video:title>
+      Jago vs Froot, Lab Monster 116 - Sets on Stream
+    </video:title>
+    <video:description>
+      Watch Jago vs Froot in Round 5 of Lab Monster 116, streamed by lab_monster
+    </video:description>
+    <video:player_loc allow_embed="yes" autoplay="autoplay">
+      https://player.twitch.tv/?channel=lab_monster&amp;parent=setsonstream.tv
+    </video:player_loc>
+    <video:duration>565</video:duration>
+    <video:publication_date>2026-11-28T23:51:35.000Z</video:publication_date>
+    <video:uploader>lab_monster</video:uploader>
+    <video:expiration_date>2026-12-06T23:51:35.000Z</video:expiration_date>
+  </video:video>
+</url>
+<url>
   <loc>https://setsonstream.tv/game/super-smash-bros-melee/tournament/the-guild-trials-85-1/set/110620232/</loc>
   <lastmod>2026-11-28T03:52:36.000Z</lastmod>
   <changefreq>daily</changefreq>

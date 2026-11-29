@@ -1,9 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url>
+  <loc>https://setsonstream.tv/game/tekken-8/tournament/cyberfight-november/set/110649281/</loc>
+  <lastmod>2026-11-28T19:24:50.000Z</lastmod>
+  <changefreq>daily</changefreq>
+  <priority>0.8</priority>
+  <video:video>
+    <video:thumbnail_loc>
+      https://images.start.gg/images/tournament/966779/image-4bb464447bca87f150d2f0ae45408cd7.png
+    </video:thumbnail_loc>
+    <video:title>
+      Hyden vs Trimur, CyberFight November - Sets on Stream
+    </video:title>
+    <video:description>
+      Watch Hyden vs Trimur in Winners Quarter-Final of CyberFight November, streamed by skrybatv
+    </video:description>
+    <video:player_loc allow_embed="yes" autoplay="autoplay">
+      https://player.twitch.tv/?video=2943322716&amp;t=3h50m30s&amp;parent=setsonstream.tv
+    </video:player_loc>
+    <video:duration>519</video:duration>
+    <video:publication_date>2026-11-28T19:10:36.000Z</video:publication_date>
+    <video:uploader>skrybatv</video:uploader>
+    <video:expiration_date>2026-12-06T19:10:36.000Z</video:expiration_date>
+  </video:video>
+</url>
+<url>
   <loc>https://setsonstream.tv/game/tekken-8/tournament/cyberfight-november/set/110638717/</loc>
-  <lastmod>2026-11-28T18:24:30.000Z</lastmod>
-  <changefreq>hourly</changefreq>
+  <lastmod>2026-11-28T18:34:53.000Z</lastmod>
+  <changefreq>daily</changefreq>
   <priority>0.8</priority>
   <video:video>
     <video:thumbnail_loc>
@@ -18,7 +42,7 @@
     <video:player_loc allow_embed="yes" autoplay="autoplay">
       https://player.twitch.tv/?video=2943322716&amp;t=3h4m24s&amp;parent=setsonstream.tv
     </video:player_loc>
-    <video:duration>696</video:duration>
+    <video:duration>474</video:duration>
     <video:publication_date>2026-11-28T18:24:30.000Z</video:publication_date>
     <video:uploader>skrybatv</video:uploader>
     <video:expiration_date>2026-12-06T18:24:30.000Z</video:expiration_date>
@@ -8374,30 +8398,6 @@
     <video:publication_date>2026-11-14T10:16:11.000Z</video:publication_date>
     <video:uploader>TEKKEN</video:uploader>
     <video:expiration_date>2026-11-22T10:16:11.000Z</video:expiration_date>
-  </video:video>
-</url>
-<url>
-  <loc>https://setsonstream.tv/game/tekken-8/tournament/tgu-2026/set/110113902/</loc>
-  <lastmod>2026-11-14T10:18:33.000Z</lastmod>
-  <changefreq>daily</changefreq>
-  <priority>0.8</priority>
-  <video:video>
-    <video:thumbnail_loc>
-      https://images.start.gg/images/tournament/895838/image-0f64ff8f73934fcf8d4fe575a4691b66.jpg
-    </video:thumbnail_loc>
-    <video:title>
-      KIWOOM DRX | KNEE vs Alohalo, TGU 2026 - Sets on Stream
-    </video:title>
-    <video:description>
-      Watch KIWOOM DRX | KNEE vs Alohalo in Winners Round 2 of TGU 2026, streamed by MirageOrg
-    </video:description>
-    <video:player_loc allow_embed="yes" autoplay="autoplay">
-      https://player.twitch.tv/?video=2928279312&amp;t=6h15m58s&amp;parent=setsonstream.tv
-    </video:player_loc>
-    <video:duration>671</video:duration>
-    <video:publication_date>2026-11-14T10:04:29.000Z</video:publication_date>
-    <video:uploader>MirageOrg</video:uploader>
-    <video:expiration_date>2026-11-22T10:04:29.000Z</video:expiration_date>
   </video:video>
 </url>
 </urlset>
