@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url>
+  <loc>https://setsonstream.tv/game/super-smash-bros-melee/tournament/salt-water-smash-410/set/111290659/</loc>
+  <lastmod>2026-12-17T23:23:46.000Z</lastmod>
+  <changefreq>daily</changefreq>
+  <priority>0.8</priority>
+  <video:video>
+    <video:thumbnail_loc>
+      https://images.start.gg/images/tournament/983846/image-6f1c7524234128255d108e29358fc5d6.png
+    </video:thumbnail_loc>
+    <video:title>
+      SC | nunavut kaiju vs Qwizzical, Salt Water Smash 410 - Sets on Stream
+    </video:title>
+    <video:description>
+      Watch SC | nunavut kaiju vs Qwizzical in Round 3 of Salt Water Smash 410, streamed by SmashNL
+    </video:description>
+    <video:player_loc allow_embed="yes" autoplay="autoplay">
+      https://player.twitch.tv/?video=2961635224&amp;t=0h2m15s&amp;parent=setsonstream.tv
+    </video:player_loc>
+    <video:duration>745</video:duration>
+    <video:publication_date>2026-12-17T23:10:52.000Z</video:publication_date>
+    <video:uploader>SmashNL</video:uploader>
+    <video:expiration_date>2026-12-25T23:10:52.000Z</video:expiration_date>
+  </video:video>
+</url>
+<url>
   <loc>https://setsonstream.tv/game/super-smash-bros-melee/tournament/nycmelee-s-stock-exchange-78/set/111279472/</loc>
   <lastmod>2026-12-17T05:31:59.000Z</lastmod>
   <changefreq>daily</changefreq>
@@ -14374,30 +14398,6 @@
     <video:publication_date>2026-12-02T02:14:11.000Z</video:publication_date>
     <video:uploader>uwsmashclub</video:uploader>
     <video:expiration_date>2026-12-10T02:14:11.000Z</video:expiration_date>
-  </video:video>
-</url>
-<url>
-  <loc>https://setsonstream.tv/game/super-smash-bros-melee/tournament/uw-melee-weekly-fall-26-12-dollar-duels/set/110760313/</loc>
-  <lastmod>2026-12-02T02:20:17.000Z</lastmod>
-  <changefreq>daily</changefreq>
-  <priority>0.8</priority>
-  <video:video>
-    <video:thumbnail_loc>
-      https://images.start.gg/images/tournament/979943/image-5a7c630ca28805b75345a19be087ec81.jpg
-    </video:thumbnail_loc>
-    <video:title>
-      zoist | Ampp vs Andy Chung, UW Melee Weekly (Fall &apos;26) # 12 - Dollar Duels - Sets on Stream
-    </video:title>
-    <video:description>
-      Watch zoist | Ampp vs Andy Chung in Winners Final of UW Melee Weekly (Fall &apos;26) # 12 - Dollar Duels, streamed by uwsmashclub
-    </video:description>
-    <video:player_loc allow_embed="yes" autoplay="autoplay">
-      https://player.twitch.tv/?video=2946620896&amp;t=2h3m35s&amp;parent=setsonstream.tv
-    </video:player_loc>
-    <video:duration>657</video:duration>
-    <video:publication_date>2026-12-02T01:59:28.000Z</video:publication_date>
-    <video:uploader>uwsmashclub</video:uploader>
-    <video:expiration_date>2026-12-10T01:59:28.000Z</video:expiration_date>
   </video:video>
 </url>
 </urlset>
