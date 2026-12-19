@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url>
+  <loc>https://setsonstream.tv/game/street-fighter-6/tournament/whiff-city-xxii-december-2026-barrie-monthly-fighting-game-tournament/set/111360638/</loc>
+  <lastmod>2026-12-19T18:49:23.000Z</lastmod>
+  <changefreq>daily</changefreq>
+  <priority>0.8</priority>
+  <video:video>
+    <video:thumbnail_loc>
+      https://images.start.gg/images/tournament/979556/image-de0b8653b03d1f1a6e938a41de25e36b.jpg
+    </video:thumbnail_loc>
+    <video:title>
+      Anybug vs MonochromeC, Whiff City XXII - December 2026 - Barrie Monthly Fighting Game Tournament - Sets on Stream
+    </video:title>
+    <video:description>
+      Watch Anybug vs MonochromeC in Winners Quarter-Final of Whiff City XXII - December 2026 - Barrie Monthly Fighting Game Tournament, streamed by BarrieWhiffCity
+    </video:description>
+    <video:player_loc allow_embed="yes" autoplay="autoplay">
+      https://player.twitch.tv/?video=2963259060&amp;t=0h15m58s&amp;parent=setsonstream.tv
+    </video:player_loc>
+    <video:duration>259</video:duration>
+    <video:publication_date>2026-12-19T18:38:28.000Z</video:publication_date>
+    <video:uploader>BarrieWhiffCity</video:uploader>
+    <video:expiration_date>2026-12-27T18:38:28.000Z</video:expiration_date>
+  </video:video>
+</url>
+<url>
   <loc>https://setsonstream.tv/game/street-fighter-6/tournament/nexus-3-friday-december-18th/set/111337055/</loc>
   <lastmod>2026-12-19T06:56:20.000Z</lastmod>
   <changefreq>daily</changefreq>
@@ -7174,30 +7198,6 @@
     <video:publication_date>2026-12-05T13:13:56.000Z</video:publication_date>
     <video:uploader>MerseysideFGC</video:uploader>
     <video:expiration_date>2026-12-13T13:13:56.000Z</video:expiration_date>
-  </video:video>
-</url>
-<url>
-  <loc>https://setsonstream.tv/game/street-fighter-6/tournament/defense-square-zero/set/110879584/</loc>
-  <lastmod>2026-12-05T13:20:14.000Z</lastmod>
-  <changefreq>daily</changefreq>
-  <priority>0.8</priority>
-  <video:video>
-    <video:thumbnail_loc>
-      https://images.start.gg/images/tournament/945352/image-b6870537b76e1a4669ee9959cb9a7a80.png
-    </video:thumbnail_loc>
-    <video:title>
-      LordGinger vs Ewen, Defense Square Zero - Sets on Stream
-    </video:title>
-    <video:description>
-      Watch LordGinger vs Ewen in Winners Round 1 of Defense Square Zero, streamed by guildfordfgc
-    </video:description>
-    <video:player_loc allow_embed="yes" autoplay="autoplay">
-      https://player.twitch.tv/?video=2949860135&amp;t=0h0m0s&amp;parent=setsonstream.tv
-    </video:player_loc>
-    <video:duration>984</video:duration>
-    <video:publication_date>2026-12-05T12:59:56.000Z</video:publication_date>
-    <video:uploader>guildfordfgc</video:uploader>
-    <video:expiration_date>2026-12-13T12:59:56.000Z</video:expiration_date>
   </video:video>
 </url>
 </urlset>
