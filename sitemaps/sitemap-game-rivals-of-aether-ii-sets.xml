@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url>
+  <loc>https://setsonstream.tv/game/rivals-of-aether-ii/tournament/4o4-by-sh33rz-rivals-bi-weekly-14/set/111424996/</loc>
+  <lastmod>2026-12-20T23:09:17.000Z</lastmod>
+  <changefreq>hourly</changefreq>
+  <priority>0.8</priority>
+  <video:video>
+    <video:thumbnail_loc>
+      https://images.start.gg/images/tournament/983983/image-1b5147494408975a90a8ac65d5ff9379.jpg
+    </video:thumbnail_loc>
+    <video:title>
+      KrobbleGoo vs TRANS RIGHTS | Whistle, 4o4 By Sh33rZ: Rivals Bi-Weekly - Sets on Stream
+    </video:title>
+    <video:description>
+      Watch KrobbleGoo vs TRANS RIGHTS | Whistle in Winners Round 1 of 4o4 By Sh33rZ: Rivals Bi-Weekly, streamed by 4o4esports
+    </video:description>
+    <video:player_loc allow_embed="yes" autoplay="autoplay">
+      https://player.twitch.tv/?video=2964454219&amp;t=0h0m0s&amp;parent=setsonstream.tv
+    </video:player_loc>
+    <video:duration>1649</video:duration>
+    <video:publication_date>2026-12-20T23:09:17.000Z</video:publication_date>
+    <video:uploader>4o4esports</video:uploader>
+    <video:expiration_date>2026-12-28T23:09:17.000Z</video:expiration_date>
+  </video:video>
+</url>
+<url>
   <loc>https://setsonstream.tv/game/rivals-of-aether-ii/tournament/gamer-guild-5/set/111408766/</loc>
   <lastmod>2026-12-20T18:55:36.000Z</lastmod>
   <changefreq>daily</changefreq>
@@ -4774,30 +4798,6 @@
     <video:publication_date>2026-11-28T00:48:20.000Z</video:publication_date>
     <video:uploader>bros_calamity</video:uploader>
     <video:expiration_date>2026-12-06T00:48:20.000Z</video:expiration_date>
-  </video:video>
-</url>
-<url>
-  <loc>https://setsonstream.tv/game/rivals-of-aether-ii/tournament/b-airs-at-the-barnyard-563/set/110614115/</loc>
-  <lastmod>2026-11-28T01:01:01.000Z</lastmod>
-  <changefreq>daily</changefreq>
-  <priority>0.8</priority>
-  <video:video>
-    <video:thumbnail_loc>
-      https://images.start.gg/images/tournament/977199/image-7fe41606cd5b0dd73ea20ac303031bc3.jpg
-    </video:thumbnail_loc>
-    <video:title>
-      Wade u know that&apos;s a lie vs 585Z | Shotglass, B-Airs at the Barnyard #563 - Sets on Stream
-    </video:title>
-    <video:description>
-      Watch Wade u know that&apos;s a lie vs 585Z | Shotglass in Round 2 of B-Airs at the Barnyard #563, streamed by Bros. Calamity
-    </video:description>
-    <video:player_loc allow_embed="yes" autoplay="autoplay">
-      https://www.youtube.com/embed/KqnNqobjz4g?start=1179s
-    </video:player_loc>
-    <video:duration>1209</video:duration>
-    <video:publication_date>2026-11-28T00:39:35.000Z</video:publication_date>
-    <video:uploader>Bros. Calamity</video:uploader>
-    <video:expiration_date>2026-12-06T00:39:35.000Z</video:expiration_date>
   </video:video>
 </url>
 </urlset>
