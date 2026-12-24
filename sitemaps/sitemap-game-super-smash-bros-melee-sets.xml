@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url>
+  <loc>https://setsonstream.tv/game/super-smash-bros-melee/tournament/hog-phoenix-11-10/set/111487505/</loc>
+  <lastmod>2026-12-24T00:38:47.000Z</lastmod>
+  <changefreq>hourly</changefreq>
+  <priority>0.8</priority>
+  <video:video>
+    <video:thumbnail_loc>
+      https://images.start.gg/images/tournament/986180/image-d96d91a26dbe607e2166027befe63ef8.png
+    </video:thumbnail_loc>
+    <video:title>
+      tanktop12345678910 vs Lunar, HoG: Phoenix 11.10 - Sets on Stream
+    </video:title>
+    <video:description>
+      Watch tanktop12345678910 vs Lunar in Winners Round 1 of HoG: Phoenix 11.10, streamed by hog_ct
+    </video:description>
+    <video:player_loc allow_embed="yes" autoplay="autoplay">
+      https://player.twitch.tv/?video=2967248177&amp;t=0h8m3s&amp;parent=setsonstream.tv
+    </video:player_loc>
+    <video:duration>958</video:duration>
+    <video:publication_date>2026-12-24T00:38:47.000Z</video:publication_date>
+    <video:uploader>hog_ct</video:uploader>
+    <video:expiration_date>2027-01-01T00:38:47.000Z</video:expiration_date>
+  </video:video>
+</url>
+<url>
+  <loc>https://setsonstream.tv/game/super-smash-bros-melee/tournament/raptor-boost-172-the-weekly-before-christmas/set/111487686/</loc>
+  <lastmod>2026-12-24T00:37:55.000Z</lastmod>
+  <changefreq>hourly</changefreq>
+  <priority>0.8</priority>
+  <video:video>
+    <video:thumbnail_loc>
+      https://images.start.gg/images/tournament/986214/image-3cd745bafd17c53d21a567346bc528fd.png
+    </video:thumbnail_loc>
+    <video:title>
+      Espurr | Oshabetta vs VHS, Raptor Boost 172: The Weekly Before Christmas - Sets on Stream
+    </video:title>
+    <video:description>
+      Watch Espurr | Oshabetta vs VHS in Winners Semi-Final of Raptor Boost 172: The Weekly Before Christmas, streamed by GameGroveWV
+    </video:description>
+    <video:player_loc allow_embed="yes" autoplay="autoplay">
+      https://player.twitch.tv/?channel=GameGroveWV&amp;parent=setsonstream.tv
+    </video:player_loc>
+    <video:duration>1010</video:duration>
+    <video:publication_date>2026-12-24T00:37:55.000Z</video:publication_date>
+    <video:uploader>GameGroveWV</video:uploader>
+    <video:expiration_date>2027-01-01T00:37:55.000Z</video:expiration_date>
+  </video:video>
+</url>
+<url>
   <loc>https://setsonstream.tv/game/super-smash-bros-melee/tournament/new-game-plus-revival-11-10/set/111468429/</loc>
   <lastmod>2026-12-23T03:09:25.000Z</lastmod>
   <changefreq>daily</changefreq>
@@ -14374,30 +14422,6 @@
     <video:publication_date>2026-12-05T19:00:40.000Z</video:publication_date>
     <video:uploader>nimbusroshi</video:uploader>
     <video:expiration_date>2026-12-13T19:00:40.000Z</video:expiration_date>
-  </video:video>
-</url>
-<url>
-  <loc>https://setsonstream.tv/game/super-smash-bros-melee/tournament/quartered-28-hard-reads/set/110890735/</loc>
-  <lastmod>2026-12-05T19:11:29.000Z</lastmod>
-  <changefreq>daily</changefreq>
-  <priority>0.8</priority>
-  <video:video>
-    <video:thumbnail_loc>
-      https://images.start.gg/images/tournament/974433/image-184eac08ff09f010cf48422fe9417e51.png
-    </video:thumbnail_loc>
-    <video:title>
-      Pete&apos;s Pad | Fred Monkey vs Leeum, QUARTERED 28: HARD READS - Sets on Stream
-    </video:title>
-    <video:description>
-      Watch Pete&apos;s Pad | Fred Monkey vs Leeum in Losers Quarter-Final of QUARTERED 28: HARD READS, streamed by phoenixsmash
-    </video:description>
-    <video:player_loc allow_embed="yes" autoplay="autoplay">
-      https://player.twitch.tv/?video=2949884297&amp;t=5h17m23s&amp;parent=setsonstream.tv
-    </video:player_loc>
-    <video:duration>681</video:duration>
-    <video:publication_date>2026-12-05T18:56:49.000Z</video:publication_date>
-    <video:uploader>phoenixsmash</video:uploader>
-    <video:expiration_date>2026-12-13T18:56:49.000Z</video:expiration_date>
   </video:video>
 </url>
 </urlset>
