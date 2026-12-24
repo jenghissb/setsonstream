@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url>
+  <loc>https://setsonstream.tv/game/guilty-gear-strive/tournament/juicy-game-night-193/set/111490497/</loc>
+  <lastmod>2026-12-24T01:22:33.000Z</lastmod>
+  <changefreq>daily</changefreq>
+  <priority>0.8</priority>
+  <video:video>
+    <video:thumbnail_loc>
+      https://images.start.gg/images/tournament/985645/image-124f9ca378748fcbdd43f6dee1d50234.png
+    </video:thumbnail_loc>
+    <video:title>
+      Hotnix vs revenge, Juicy Game Night #193 - Sets on Stream
+    </video:title>
+    <video:description>
+      Watch Hotnix vs revenge in Winners Round 1 of Juicy Game Night #193, streamed by westinite
+    </video:description>
+    <video:player_loc allow_embed="yes" autoplay="autoplay">
+      https://player.twitch.tv/?video=2967274210&amp;t=0h1m32s&amp;parent=setsonstream.tv
+    </video:player_loc>
+    <video:duration>647</video:duration>
+    <video:publication_date>2026-12-24T01:04:48.000Z</video:publication_date>
+    <video:uploader>westinite</video:uploader>
+    <video:expiration_date>2027-01-01T01:04:48.000Z</video:expiration_date>
+  </video:video>
+</url>
+<url>
   <loc>https://setsonstream.tv/game/guilty-gear-strive/tournament/cfg-tuesday-trials-272-away-in-a-mag3r/set/111469744/</loc>
   <lastmod>2026-12-23T04:35:18.000Z</lastmod>
   <changefreq>daily</changefreq>
@@ -4774,30 +4798,6 @@
     <video:publication_date>2026-12-09T03:33:40.000Z</video:publication_date>
     <video:uploader>GameArenaCo</video:uploader>
     <video:expiration_date>2026-12-17T03:33:40.000Z</video:expiration_date>
-  </video:video>
-</url>
-<url>
-  <loc>https://setsonstream.tv/game/guilty-gear-strive/tournament/cfg-tuesday-trials-270-shepdogs-of-fire/set/111018970/</loc>
-  <lastmod>2026-12-09T03:39:36.000Z</lastmod>
-  <changefreq>daily</changefreq>
-  <priority>0.8</priority>
-  <video:video>
-    <video:thumbnail_loc>
-      https://images.start.gg/images/tournament/982145/image-d70ba6b800ae21f93e4cca55df9e0e39.png
-    </video:thumbnail_loc>
-    <video:title>
-      YoKai|Yuri|CMW | PulverizerX vs QUIZNOS | mooni, CFG Tuesday Trials 270: Shepdogs of Fire - Sets on Stream
-    </video:title>
-    <video:description>
-      Watch YoKai|Yuri|CMW | PulverizerX vs QUIZNOS | mooni in Losers Quarter-Final of CFG Tuesday Trials 270: Shepdogs of Fire, streamed by GameArenaCo
-    </video:description>
-    <video:player_loc allow_embed="yes" autoplay="autoplay">
-      https://player.twitch.tv/?video=2953317062&amp;t=3h57m19s&amp;parent=setsonstream.tv
-    </video:player_loc>
-    <video:duration>658</video:duration>
-    <video:publication_date>2026-12-09T03:22:39.000Z</video:publication_date>
-    <video:uploader>GameArenaCo</video:uploader>
-    <video:expiration_date>2026-12-17T03:22:39.000Z</video:expiration_date>
   </video:video>
 </url>
 </urlset>
