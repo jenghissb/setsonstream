@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url>
+  <loc>https://setsonstream.tv/game/street-fighter-6/tournament/mid-hudson-mayhem-49/set/111523928/</loc>
+  <lastmod>2026-12-26T21:14:05.000Z</lastmod>
+  <changefreq>daily</changefreq>
+  <priority>0.8</priority>
+  <video:video>
+    <video:thumbnail_loc>
+      https://images.start.gg/images/tournament/978211/image-35492b9691c8c74f327bfa868f2e3726.png
+    </video:thumbnail_loc>
+    <video:title>
+      Redthunder vs MHM | Muhbeans, Mid Hudson Mayhem #49 - Sets on Stream
+    </video:title>
+    <video:description>
+      Watch Redthunder vs MHM | Muhbeans in Losers Semi-Final of Mid Hudson Mayhem #49, streamed by midhudsonmayhem
+    </video:description>
+    <video:player_loc allow_embed="yes" autoplay="autoplay">
+      https://player.twitch.tv/?video=2969487349&amp;t=2h47m24s&amp;parent=setsonstream.tv
+    </video:player_loc>
+    <video:duration>594</video:duration>
+    <video:publication_date>2026-12-26T21:01:09.000Z</video:publication_date>
+    <video:uploader>midhudsonmayhem</video:uploader>
+    <video:expiration_date>2027-01-03T21:01:09.000Z</video:expiration_date>
+  </video:video>
+</url>
+<url>
   <loc>https://setsonstream.tv/game/street-fighter-6/tournament/mid-hudson-mayhem-49/set/111523886/</loc>
   <lastmod>2026-12-26T19:59:04.000Z</lastmod>
   <changefreq>daily</changefreq>
@@ -7174,30 +7198,6 @@
     <video:publication_date>2026-12-10T01:33:00.000Z</video:publication_date>
     <video:uploader>neorussell</video:uploader>
     <video:expiration_date>2026-12-18T01:33:00.000Z</video:expiration_date>
-  </video:video>
-</url>
-<url>
-  <loc>https://setsonstream.tv/game/street-fighter-6/tournament/stun-city-12-09-2026-t8-sf6-avatar-and-ff-casuals/set/111041175/</loc>
-  <lastmod>2026-12-10T01:25:46.000Z</lastmod>
-  <changefreq>daily</changefreq>
-  <priority>0.8</priority>
-  <video:video>
-    <video:thumbnail_loc>
-      https://images.start.gg/images/tournament/981772/image-c30d6c94ee50792181a531bea8f08ffb.jpg
-    </video:thumbnail_loc>
-    <video:title>
-      Epsyl0n vs fent brick, Stun City 12/09/2026 - T8, SF6, Avatar, and FF + casuals - Sets on Stream
-    </video:title>
-    <video:description>
-      Watch Epsyl0n vs fent brick in Winners Final of Stun City 12/09/2026 - T8, SF6, Avatar, and FF + casuals, streamed by neorussell
-    </video:description>
-    <video:player_loc allow_embed="yes" autoplay="autoplay">
-      https://player.twitch.tv/?video=2954298461&amp;t=0h32m49s&amp;parent=setsonstream.tv
-    </video:player_loc>
-    <video:duration>715</video:duration>
-    <video:publication_date>2026-12-10T01:12:21.000Z</video:publication_date>
-    <video:uploader>neorussell</video:uploader>
-    <video:expiration_date>2026-12-18T01:12:21.000Z</video:expiration_date>
   </video:video>
 </url>
 </urlset>
