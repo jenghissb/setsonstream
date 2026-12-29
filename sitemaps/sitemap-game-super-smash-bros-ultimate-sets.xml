@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url>
+  <loc>https://setsonstream.tv/game/super-smash-bros-ultimate/tournament/magna-arena-272/set/111606926/</loc>
+  <lastmod>2026-12-29T18:31:41.000Z</lastmod>
+  <changefreq>hourly</changefreq>
+  <priority>0.8</priority>
+  <video:video>
+    <video:thumbnail_loc>
+      https://images.start.gg/images/tournament/986676/image-c9492041c4f1f05a2f4459150692a50a.png
+    </video:thumbnail_loc>
+    <video:title>
+      ARK | FYS | Mabipofroyastoche vs 3QI | WokS, Magna Arena #272 - Sets on Stream
+    </video:title>
+    <video:description>
+      Watch ARK | FYS | Mabipofroyastoche vs 3QI | WokS in Winners Round 1 of Magna Arena #272, streamed by SmashStrasbourg
+    </video:description>
+    <video:player_loc allow_embed="yes" autoplay="autoplay">
+      https://player.twitch.tv/?video=2972291105&amp;t=1h10m34s&amp;parent=setsonstream.tv
+    </video:player_loc>
+    <video:duration>837</video:duration>
+    <video:publication_date>2026-12-29T18:31:41.000Z</video:publication_date>
+    <video:uploader>SmashStrasbourg</video:uploader>
+    <video:expiration_date>2027-01-06T18:31:41.000Z</video:expiration_date>
+  </video:video>
+</url>
+<url>
   <loc>https://setsonstream.tv/game/super-smash-bros-ultimate/tournament/movement-smash-300-pre-weekly/set/111601287/</loc>
   <lastmod>2026-12-29T05:50:47.000Z</lastmod>
   <changefreq>daily</changefreq>
@@ -71974,30 +71998,6 @@
     <video:publication_date>2026-12-17T00:33:51.000Z</video:publication_date>
     <video:uploader>vgbootcamp</video:uploader>
     <video:expiration_date>2026-12-25T00:33:51.000Z</video:expiration_date>
-  </video:video>
-</url>
-<url>
-  <loc>https://setsonstream.tv/game/super-smash-bros-ultimate/tournament/wilkes-gold-mine-92-ft-mario-party/set/111274998/</loc>
-  <lastmod>2026-12-17T00:50:20.000Z</lastmod>
-  <changefreq>daily</changefreq>
-  <priority>0.8</priority>
-  <video:video>
-    <video:thumbnail_loc>
-      https://images.start.gg/images/tournament/984632/image-96e6c6ef47c525552b9b47d62e3a48a5.png
-    </video:thumbnail_loc>
-    <video:title>
-      DD BD | Sonicc vs Dubby.gg | CruzMissle, Wilkes Gold Mine #92 (ft. Mario Party) - Sets on Stream
-    </video:title>
-    <video:description>
-      Watch DD BD | Sonicc vs Dubby.gg | CruzMissle in Winners Round 1 of Wilkes Gold Mine #92 (ft. Mario Party), streamed by WilkesEsports
-    </video:description>
-    <video:player_loc allow_embed="yes" autoplay="autoplay">
-      https://player.twitch.tv/?video=2960827737&amp;t=0h0m0s&amp;parent=setsonstream.tv
-    </video:player_loc>
-    <video:duration>1087</video:duration>
-    <video:publication_date>2026-12-17T00:30:47.000Z</video:publication_date>
-    <video:uploader>WilkesEsports</video:uploader>
-    <video:expiration_date>2026-12-25T00:30:47.000Z</video:expiration_date>
   </video:video>
 </url>
 </urlset>
